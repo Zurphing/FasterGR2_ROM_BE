@@ -1,0 +1,12 @@
+title: Faster GR2 BE
+original Author: Zurphing
+description: ROM version of FasterGR2, intended for Boss/Enemy rando
+assets:
+- name: obj/B_CA050.mdlx
+  method: binarc  
+  source:
+  - name: b_ca
+    method: bdscript
+    type: Bdx
+    source:
+    - name: B_CA050_b_ca.bdscript
